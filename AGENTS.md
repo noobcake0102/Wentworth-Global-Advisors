@@ -96,10 +96,11 @@ summary:
 ## Standing rules
 
 - **Production publishes are manual. Confirm with Mike.** Treat Netlify, GitHub
-  Pages, Vercel, or any other host as publish-on-confirmation. `README.md`
-  says every push to `main` auto-deploys. Root `netlify.toml` does not contain
-  an auto-deploy switch. It sets `publish = "."`, HTML pretty URLs, and
-  response headers. Describe that committed config. Do not flip it, do not
+  Pages, Vercel, or any other host as publish-on-confirmation. An earlier
+  README described every push to `main` as an auto-deploy. The current
+  README records that wording as historical. Root `netlify.toml` does not
+  contain an auto-deploy switch. It sets `publish = "."`, HTML pretty URLs,
+  and response headers. Describe that committed config. Do not flip it, do not
   change host settings, and do not publish from a task that did not explicitly
   ask for a deploy.
 - **Never invent client claims, case-study results, or stats.** Document and

@@ -73,7 +73,7 @@ map:
 | `.nojekyll` present | No `.nojekyll` file |
 | "All paths are document-relative" and open `index.html` by double-click | Pages use root-absolute URLs and need a local static server |
 | Diagram omitted later directories | `insights/`, `briefings/`, `training/`, `tests/`, `thank-you.html`, `_headers`, root logo SVGs, and `images/` are in the tree |
-| "Every push to `main` auto-deploys" | Root `netlify.toml` has no auto-deploy switch. See Delivery below |
+| Earlier README: "Every push to `main` auto-deploys" | Current README records that wording as historical. Root `netlify.toml` has no auto-deploy switch. See Delivery below |
 
 `_redirects` still sends the old folder URLs to the flat HTML files.
 
@@ -230,8 +230,9 @@ the pages that load the file, and update the homepage assertion in
 Production publishes stay manual. Confirm with Mike before a Netlify or other
 host publish. Do not change site settings, and do not edit `netlify.toml` to
 turn a deploy behavior on or off, unless the task is specifically that config
-change. `README.md` describes auto-deploy on push to `main`. That sentence is
-not a switch in `netlify.toml`.
+change. An earlier README described auto-deploy on push to `main`. The
+current README records that wording as historical. That description was never
+a switch in `netlify.toml`.
 
 No `.github/workflows` directory is present. The marketing check is:
 
